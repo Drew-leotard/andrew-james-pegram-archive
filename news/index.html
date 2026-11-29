@@ -167,6 +167,38 @@ title: News
     opacity: 0.8;
   }
 
+  .map-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: fit-content;
+    margin: 0 auto 7vh;
+    padding: 8px 14px;
+    color: var(--green);
+    border: 1px solid rgba(158, 124, 2, 0.45);
+    text-decoration: none;
+    transition: color 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+  }
+
+  .map-link:hover {
+    color: var(--gold);
+    border-color: var(--gold);
+    background: rgba(158, 124, 2, 0.04);
+  }
+
+  .map-icon {
+    width: 23px;
+    height: 23px;
+    flex: 0 0 23px;
+  }
+
+  .map-link-text {
+    font-size: 11px;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+  }
+
   /* EPOCH ARTICLE PANELS */
 
   .epoch-panel {
@@ -264,7 +296,7 @@ title: News
 
   <nav class="epoch-navigation" aria-label="News archive periods">
 
-    <button class="epoch-button" type="button" data-epoch="love-studio" aria-expanded="false">
+    <button class="epoch-button" type="button" data-epoch="love-studio" aria-expanded="true">
       Love Studio
       <span class="epoch-years">2023 – 2026</span>
     </button>
@@ -291,10 +323,21 @@ title: News
 
   </nav>
 
+  <!-- MAP OF EPOCHS -->
+
+  <a class="map-link" href="{{ '/map/' | relative_url }}" aria-label="View on Map of Epochs">
+    <svg class="map-icon" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M3.5 7.5L11.5 4.5L20.5 7.5L28.5 4.5V24.5L20.5 27.5L11.5 24.5L3.5 27.5V7.5Z" stroke="currentColor" stroke-width="1.25" stroke-linejoin="round"/>
+      <path d="M11.5 4.5V24.5M20.5 7.5V27.5" stroke="currentColor" stroke-width="1.1"/>
+      <path d="M6.5 18.5C9 15.5 11 19 14 15.5C17 12 19 15.5 22 12.5C24 10.5 25 11 26 9.5" stroke="currentColor" stroke-width="1.25" stroke-linecap="round"/>
+    </svg>
+    <span class="map-link-text">View on Map of Epochs</span>
+  </a>
+
 
   <!-- EPOCH ARTICLES -->
 
-  <section class="epoch-panel" id="love-studio" hidden>
+  <section class="epoch-panel" id="love-studio">
     {% for story in stories %}
       {% assign story_year = story.date | date: "%Y" | plus: 0 %}
       {% if story_year >= 2023 and story_year <= 2026 %}
@@ -430,8 +473,13 @@ document.addEventListener("DOMContentLoaded", function () {
       panel.hidden = true;
     });
 
-    if (heading) {
-      heading.textContent = category ? category + " stories" : "News";
+    /*
+      The main page heading remains "News".
+      Epoch selection does not change the heading.
+    */
+
+    if (heading && !category) {
+      heading.textContent = "News";
     }
 
   }
@@ -458,16 +506,42 @@ document.addEventListener("DOMContentLoaded", function () {
       button.setAttribute("aria-expanded", "true");
       selectedPanel.hidden = false;
 
-      // Use the button's visible title, excluding the year label
-      const title = button.firstChild.textContent.trim();
-
-      if (heading) {
-        heading.textContent = title;
-      }
+      /*
+        The News heading deliberately remains unchanged.
+        The selected epoch name is NOT inserted into the heading.
+      */
 
     });
 
   });
+
+
+  // DEFAULT EPOCH: LOVE STUDIO
+
+  if (!category) {
+
+    const loveButton = document.querySelector('.epoch-button[data-epoch="love-studio"]');
+    const lovePanel = document.getElementById("love-studio");
+
+    if (loveButton && lovePanel) {
+
+      loveButton.classList.add("active");
+      loveButton.setAttribute("aria-expanded", "true");
+      lovePanel.hidden = false;
+
+      /*
+        Keep the page heading as "News".
+        Love Studio is selected visually and its stories are displayed,
+        but its title does not replace the main News heading.
+      */
+
+      if (heading) {
+        heading.textContent = "News";
+      }
+
+    }
+
+  }
 
 });
 </script>
