@@ -4,7 +4,7 @@ date: 2009-10-24
 permalink: /news/the_waterfall_single/
 categories:
   - stories
-  - EPOCH:beginnings
+  - EPOCH:studio projects
   - single
   - the waterfall
   - big beat alliance
