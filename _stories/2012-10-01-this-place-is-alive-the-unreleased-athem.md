@@ -10,8 +10,8 @@ categories:
 ---
 On the 1st of November 2012, almost two years to the day after arriving in Berlin, an ecstatic, bouncing, horn-driven dance anthem tore forth and inspired a whole fortnight of frenzied production in anticipation of its release onto local dancefloors in and around the city. It never happened.
 
-Drew✍️ "I'd sampled an obscure Latin American song using an old dial radio, which was initially set up to sample radio interference, and began looping one section of the recording that got stuck in my ears. The vocals were unintelligible, but the horns rang out with this bright, uplifting melody that became the seed out of which the whole dancefloor-destined anthem could grow. 
+Drew✍️ "I'd sampled an obscure Latin American song using an old dial radio, which was initially set up to sample radio interference, and began looping one section of the recording that got stuck in my ears. The vocals were unintelligible, but the horns rang out with this bright, uplifting melody that became the seed out of which the whole dancefloor-destined anthem could grow." 
 
 It was never officially released. No other versions of the track exist. Its mix and master were afterthoughts compared to its richly energised and authentic creation. The track gained a little exposure on the then repository of choice 'Soundcloud' - "amazing sounds in the kick!", one commenter proclaimed. It quickly became a 'so what' track. Orphaned and on its way into the dust archives of a forgotten hard drive.
 
-Drew✍️ "Looking back, 'This Place Is Alive' marked the confusing time after an album is released when, unbeknownst to me then, a slurry of experiments began to dilute and confuse the sound I'd found in my debut album 'Little Victories'.
+Drew✍️ "Looking back, 'This Place Is Alive' marked the confusing time after an album is released when, unbeknownst to me then, a slurry of experiments began to dilute and confuse the sound I'd found in my debut album 'Little Victories'."
