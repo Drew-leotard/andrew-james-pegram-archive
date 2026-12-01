@@ -318,7 +318,7 @@ title: News
 
     <button class="epoch-button" type="button" data-epoch="studio-projects" aria-expanded="false">
       Studio Projects
-      <span class="epoch-years">2010 – 2013</span>
+      <span class="epoch-years">2009 – 2013</span>
     </button>
 
   </nav>
@@ -376,7 +376,7 @@ title: News
   <section class="epoch-panel" id="studio-projects" hidden>
     {% for story in stories %}
       {% assign story_year = story.date | date: "%Y" | plus: 0 %}
-      {% if story_year >= 2010 and story_year < 2013 %}
+      {% if story_year >= 2009 and story_year < 2013 %}
         {% include story-listing.html story=story %}
       {% endif %}
     {% endfor %}
