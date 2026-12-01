@@ -17,19 +17,12 @@ Drew: "Manchester, November 2009 and the lease of my studio at Beehive Mill was 
 "The lyrics for 'The Waterfall' always cut straight through me - 
 
 I'm back at the waterfall with you
-
 You said "don't be afraid, cause if we die we'll haunt this river"
-
 And with that smile you got in
-
 And now I stand and face the end
-
 And with this trust
-
 And after 3
-
 We go together
-
 Hold hands and jump!
 
 
