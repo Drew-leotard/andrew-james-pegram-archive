@@ -17,13 +17,21 @@ Drew: "Manchester, November 2009 and the lease of my studio at Beehive Mill was 
 "The lyrics for 'The Waterfall' always cut straight through me - 
 
 I'm back at the waterfall with you
+
 You said "don't be afraid, cause if we die we'll haunt this river"
+
 And with that smile you got in
+
 And now I stand and face the end
+
 And with this trust
+
 And after 3
+
 We go together
+
 Hold hands and jump!
+
 
 Pouring directly from a vivid daydream about two lovers perched on the edge of an incredible waterfall, the track's tense and hurried vocals makes the build to that 2nd minute 'drop n roll release' all the more sweet. It seems that one lover, the protagonist, is egging the the other to jump -Daring to dive and die or survive together in an impossible fall. The truest test of faith and trust - no push, only hold hands and jump." 
 
