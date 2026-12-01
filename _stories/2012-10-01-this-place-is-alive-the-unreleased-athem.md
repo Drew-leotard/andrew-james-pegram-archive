@@ -8,7 +8,9 @@ categories:
   - single
   - this place is alive
 ---
-On the 1st of November 2012, almost two years to the day after arriving in Berlin, an ecstatic, bouncing, horn-driven dance anthem tore forth and inspired a whole fortnight of frenzied production in anticipation of its release onto local dancefloors in and around the city. 
+On the 1st of November 2012, almost two years to the day after arriving in Berlin, an ecstatic, bouncing, horn-driven dance anthem tore forth and inspired a whole fortnight of frenzied production in anticipation of its release onto local dancefloors in and around the city. It never happened.
+
+| 3 min read |
 
 I'd sampled an obscure Latin American song using a hot wired old dial radio, which was initially set up to sample radio interference and began looping the one section of this recording that jumped. The vocals were unintelligible, but the horns rang out this bright, uplifting melody that became the seed from which the whole dancefloor-destined anthem could rapidly grow.  
 
