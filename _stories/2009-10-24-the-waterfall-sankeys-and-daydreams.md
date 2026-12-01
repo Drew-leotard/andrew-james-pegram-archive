@@ -9,6 +9,16 @@ categories:
   - the waterfall
   - big beat alliance
   - gods
+
+excerpt: |
+  I'm back at the waterfall with you
+  You said "don't be afraid, cause if we die we'll haunt this river"
+  And with that smile you got in
+  And now I stand and face the end
+  And with this trust
+  And after 3
+  We go together
+  Hold hands and jump!
 ---
 Drew: "Manchester, November 2009 and the lease of my studio at Beehive Mill was coming to a close. I'd been a tenant there for years and had spent countless evenings trying to focus on producing while super club 'Sankey's' throbbed and pumped and boomed underfoot - its £20k, Berlin inspired sound system rattling my brain and trying my tired ears. Why am I here? Yes, to make the music that permeates my every waking hour - concentrate!"
 
