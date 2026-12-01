@@ -12,7 +12,7 @@ categories:
 ---
 Drew: "Manchester, November 2009 and the lease of my studio at Beehive Mill was coming to a close. I'd been a tenant there for years and had spent countless evenings trying to focus on producing while super club 'Sankey's' throbbed and pumped and boomed underfoot - its £20k, Berlin inspired sound system rattling my brain and trying my tired ears. Why am I here? Yes, to make the music that permeates my every waking hour - concentrate!"
 
-"I'd been a 'Prodigy' fan ever since 'The Prodigy Experience', and tracks like 'No Good, Start the Dance' had been racing through me as a wired teenager - only to reappear in my early 20's. During the making of 'The Waterfall' producer Liam Howlett's famous phrase "with The Prodigy, it's always about the punch in the face" was prominent. On the whole though, honestly I'm a bit softer than all that. 
+"I'd been a 'Prodigy' fan ever since 'The Prodigy Experience', and tracks like 'No Good, Start the Dance' had been racing through me as a wired teenager - only to reappear in my early 20's. During the making of 'The Waterfall', producer Liam Howlett's famous phrase "with The Prodigy, it's always about the punch in the face", was prominent. On the whole though, honestly I'm a bit softer than all that. 
 
 "The lyrics for 'The Waterfall' always cut straight through me - 
 
