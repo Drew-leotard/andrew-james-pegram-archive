@@ -25,7 +25,7 @@ And after 3
 We go together
 Hold hands and jump!
 
-Pouring directly from a vivid daydream about two lovers perched on the edge of an incredible waterfall, the track's tense and hurried vocals makes the build to that 2nd minute 'drop n roll release' all the more sweet. It seems that one lover, the protagonist, is egging the the other to jump -Daring to dive and die or survive together in an impossible fall. The truest test of faith and trust - no push, only hold hands and jump." 
+Pouring directly from a vivid daydream about two lovers perched on the edge of an incredible waterfall, the track's tense and hurried vocals makes the build to that 2nd minute 'drop n roll release' all the more sweet. It seems that one lover, the protagonist, is egging the other to jump - daring to dive and die or survive together in an impossible fall. The truest test of faith and trust - no push, only hold hands and jump." 
 
 Drew: "Big beat, breakbeat and drum loops were a big part of my sound pre-'Little Victories'. I'd been a member of the 'Big Beat Alliance', a collection of unknown breaks producers like 'Countertop Hero' who released records emi-regularly. I'd been asked curate my own live playlist - essentially a DJ set of obscure and interdependently produced big beat/breaks tracks floating around the collective at the time. One of my own tunes 'Gods', another beat focused banger, made it onto the list."
 
