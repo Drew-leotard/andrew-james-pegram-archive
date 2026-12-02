@@ -20,7 +20,7 @@ It was ready to be released.
 
 But still, It never happened.
 
-'This Place Is Alive' was never officially released. The word 'Why' remains associated with these kinds of 'non-starter records'. The track exists separate enough from your 'sound' that it feels isolated, and yet with enough of your 'touch' to be fall within your family of recognisable styles of production and arrangement.
+'This Place Is Alive' was never officially released. The word 'Why' remains associated with these kinds of 'non-starter records'. The track exists separate enough from your 'sound' that it feels isolated, and yet with enough of your 'touch' to fall within your family of recognisable styles of production and arrangement.
 
 No other versions of the track exist. Its mix and master were afterthoughts compared to the richly energised and authentic creative processes that started it all. The track gained a little exposure on the then repository of choice 'Soundcloud' - "amazing sounds in the kick!", one commenter proclaimed. It quickly became a 'so what' track, orphaned and on its way into the dust archives of a forgotten hard drive.
 
