@@ -8,7 +8,9 @@ categories:
   - single
   - this place is alive
 ---
-On the 1st of November 2012, almost two years to the day after arriving in Berlin, an ecstatic, bouncing, horn-driven dance anthem tore forth and inspired a whole fortnight of frenzied production in anticipation of its release onto local dancefloors in and around the city. It never happened.
+On the 1st of November 2012, almost two years to the day after arriving in Berlin, an ecstatic, bouncing, horn-driven dance anthem tore forth inspiring a whole fortnight of frenzied production in anticipation of an imminent release onto local dancefloors in and around the city. 
+
+It never happened.
 
 Drew "I'd sampled an obscure Latin American song using an old dial radio, which was initially set up to sample radio interference, and began looping one section of the recording that got stuck in my ears. The vocals were unintelligible, but the horns rang out with this bright, uplifting melody that became the seed out of which the whole dancefloor-destined anthem could grow." 
 
