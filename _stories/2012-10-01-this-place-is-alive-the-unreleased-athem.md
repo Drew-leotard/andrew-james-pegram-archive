@@ -14,9 +14,13 @@ It never happened.
 
 Drew "I'd sampled an obscure Latin American song using an old dial radio which was initially set up to sample radio interference, and began looping one section of the recording that got stuck in my ears. The vocals were unintelligible, but the horns rang out with this bright, uplifting melody that became the seed out of which the whole dancefloor-destined anthem could grow." 
 
-The vocals, sweet in their delivery, repeat: "So, this place is alive. We're so young!". Retro in its nod to 90's rave, but 'of its time' enough to mimic Arcade Fire's smart indie and Tame Impala's clever pop. Hold up a mirror to this track, what are you faced with? with A ruined, dusty snare meeting blipping synth arps, nestling inside a Chemical Brothers-inspired arrangement. The kick somehow began sounding like it had been made on stage, recorded, re-sampled and re-injected back into the track with the ambition to attempt the 'Stadium Electronic Dance Music' sound of aforementioned heroes The Chemical Brothers. It was ready to be released.
+The vocals, sweet in their delivery, repeat: "So, this place is alive. We're so young!". Retro in its nod to 90's rave, but 'of its time' enough to mimic Arcade Fire's smart indie and Tame Impala's clever pop. Hold up a mirror to this track, what are you faced with? with A ruined, dusty snare meeting blipping synth arps, nestling inside a Chemical Brothers-inspired arrangement. Almost accidentally, the kick somehow began sounding like it had been made on stage; recorded live, re-sampled and re-injected back into the track so as to attempt a 'Stadium Electronic Dance Music' sound made world famous by aforementioned heroes The Chemical Brothers. 
 
-It was never officially released. 'Why' remains one of those words often associated to these kinds of records - separate enough from your 'sound' that it feels isolated, and yet with enough of your 'touch' to be 1ell within your family of recognisable styles of production and arrangement.
+It was ready to be released.
+
+But still, It never happened.
+
+'This Place Is Alive' was never officially released. 'Why' remains one of those words often associated to these kinds of records - separate enough from your 'sound' that it feels isolated, and yet with enough of your 'touch' to be 1ell within your family of recognisable styles of production and arrangement.
 
 No other versions of the track exist. Its mix and master were afterthoughts compared to the richly energised and authentic creative processes that started it all. The track gained a little exposure on the then repository of choice 'Soundcloud' - "amazing sounds in the kick!", one commenter proclaimed. It quickly became a 'so what' track, orphaned and on its way into the dust archives of a forgotten hard drive.
 
