@@ -14,7 +14,7 @@ It never happened.
 
 Drew "I'd sampled an obscure Latin American song using an old dial radio which was initially set up to sample radio interference, and began looping one section of the recording that got stuck in my ears. The vocals were unintelligible, but the horns rang out with this bright, uplifting melody that became the seed out of which the whole dancefloor-destined anthem could grow." 
 
-The vocals, sweet in their delivery, repeat: "So, this place is alive. We're so young!". Retro in its nod to 90's rave, but 'of its time' enough to mimic Arcade Fire's smart indie and Tame Impala's clever pop. Hold up a mirror to this track, what are you faced with? with A ruined, dusty snare meeting blipping synth arps, nestling inside a Chemical Brothers-inspired arrangement. Almost accidentally, the kick somehow began sounding like it had been made on stage; recorded live, re-sampled and re-injected back into the track so as to attempt a 'Stadium Electronic Dance Music' sound made world famous by aforementioned heroes The Chemical Brothers. 
+The vocals, sweet in their delivery, repeat: "So, this place is alive. We're so young!". Retro in its nod to 90's rave, but 'of its time' enough to mimic Arcade Fire's smart indie and Tame Impala's clever pop. Hold up a mirror to this track, what are you faced with? A ruined, dusty snare meeting blipping synth arps, nestling inside a Chemical Brothers-inspired arrangement. The kick sound somehow began pumping like it had been made on stage; a real kick drum shell recorded live and re-sampled only to be re-injected back into the track so as to attempt that 'Stadium Electronic Dance Music' sound made world famous by aforementioned heroes The Chemical Brothers. 
 
 It was ready to be released.
 
