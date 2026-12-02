@@ -24,6 +24,6 @@ But still, It never happened.
 
 No other versions of the track exist. Its mix and master were afterthoughts compared to the richly energised and authentic creative processes that started it all. The track gained a little exposure on the then repository of choice 'Soundcloud' - "amazing sounds in the kick!", one commenter proclaimed. It quickly became a 'so what' track, orphaned and on its way into the dust archives of a forgotten hard drive.
 
-Drew "Looking back, 'This Place Is Alive' marked the confusing time after an album is released when, unbeknownst to me then, a slurry of experiments began to dilute and confuse the sound I'd found in my debut album 'Little Victories'. 
+Drew "Looking back, 'This Place Is Alive' marked the confusing time after an album is released when, unbeknownst to me then, a slurry of experiments began to dilute and confuse the sound I'd found in my debut album 'Little Victories'." 
 
-"I'd not really ever shaken that 90's thing off the backs of these tunes. Yeah, I'm a 90's child, so I'm obviously influenced by that decade. But I can't recall listening to much dance music, let alone bright, uplifting, ecstasy-fueled, rave culture anthems. It's a kind of infantile music. I can't describe it."
+"I'd never really shaken off that 90's thing off the backs of these tunes. Yeah, I'm a 90's child, so I'm obviously influenced by that decade. But I can't recall listening to much dance music, let alone bright, uplifting, ecstasy-fueled, rave culture anthems. It's a kind of infantile music. I can't describe it."
