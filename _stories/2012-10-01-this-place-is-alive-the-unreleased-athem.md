@@ -26,4 +26,4 @@ No other versions of the track exist. Its mix and master were afterthoughts comp
 
 Drew "Looking back, 'This Place Is Alive' marked the confusing time after an album is released when, unbeknownst to me then, a slurry of experiments began to dilute and confuse the sound I'd found in my debut album 'Little Victories'." 
 
-"I'd never really shaken off that 90's thing off the backs of these tunes. Yeah, I'm a 90's child, so I'm obviously influenced by that decade. But I can't recall listening to much dance music, let alone bright, uplifting, ecstasy-fueled, rave culture anthems. It's a kind of infantile music. Addictive, yet throwaway. I want to do it all again! I can't describe it."
+"I'd never really shaken that 90's thing off the backs of these tunes. Yeah, I'm a 90's child, so I'm obviously influenced by that decade. But I can't recall listening to much dance music, let alone bright, uplifting, ecstasy-fueled, rave culture anthems. It's a kind of infantile music. Addictive, yet throwaway. I want to do it all again! I can't describe it."
