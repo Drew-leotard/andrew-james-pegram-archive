@@ -63,7 +63,7 @@
       font-weight: 400;
       letter-spacing: -0.025em;
       color: var(--black);
-      margin: 0 0 28px;
+      margin: 0 0 8px;
       text-transform: uppercase;
     }
 
@@ -83,6 +83,7 @@
       line-height: 1.7;
       color: var(--black);
     }
+    
 
     article h1 {
       font-size: 32px;
@@ -102,6 +103,11 @@
       margin-bottom: 30px;
       color: var(--gold);
     }
+
+    /* Keep the first article subheading close to the main story title. */
+article > h2:first-child {
+  margin-top: 0;
+}
 
     article p {
       margin: 0 0 28px;
