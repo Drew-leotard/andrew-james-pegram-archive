@@ -11,10 +11,10 @@
     </a>
   </h2>
 
-  {% if include.story.excerpt %}
-    <div class="story-description">
-      {{ include.story.excerpt | newline_to_br }}
-    </div>
-  {% endif %}
-
+{% if include.story.excerpt %}
+  <div class="story-description">
+    {{ include.story.excerpt }}
+  </div>
+{% endif %}
+     
 </article>
